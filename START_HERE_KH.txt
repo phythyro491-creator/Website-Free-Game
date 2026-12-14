@@ -1,0 +1,26 @@
+GAMEVAULT - ADMIN DASHBOARD (Khmer quick start)
+
+1) Extract ZIP.
+2) Open the extracted folder in VS Code.
+3) Open Terminal in that folder and run:
+   npm install
+4) Copy .env.example to .env
+   Windows PowerShell:
+   Copy-Item .env.example .env
+5) Open .env and set:
+   JWT_SECRET= (random secret at least 16 characters)
+   ADMIN_KEY= (your own private admin password/key)
+   DEMO_PAYMENTS=true (testing only)
+6) Start:
+   npm start
+7) Open:
+   Store: http://localhost:3000
+   Admin: http://localhost:3000/admin
+8) Sign in to Admin using the ADMIN_KEY value from .env.
+
+IMPORTANT:
+- Never share .env or data/db.json.
+- DEMO_PAYMENTS=true credits test top-ups immediately.
+- For manual payment checking, set DEMO_PAYMENTS=false and restart server.
+- Approve a top-up only after checking that the money arrived in your ABA/Wing account.
+- This project keeps its existing JSON database and storefront. Admin is added separately.
